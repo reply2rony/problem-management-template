@@ -1,0 +1,7 @@
+problem_id,title,category,related_incidents_sample,workaround_sample,root_cause_status,status,owner_sample
+PRB-001,Repeated VPN drops for remote users,Network,INC sample x4,Reconnect and switch gateway,Under investigation,Open,IT support
+PRB-002,Printer queue stalls every Monday morning,Printing,INC sample x3,Restart print spooler,Under investigation,Open,IT support
+PRB-003,Shared drive slow at month end,Storage,INC sample x2,Move large reports off peak hours,Known error,Open,IT lead
+PRB-004,Email delays from one branch office,Email,INC sample x2,Use webmail as fallback,Under investigation,Open,IT support
+PRB-005,Application login fails after password change,Access,INC sample x5,Clear cached credentials,Fix identified,In progress,IT lead
+PRB-006,Wi-Fi dead spot in meeting room,Network,INC sample x2,Use wired connection in that room,Fix identified,In progress,IT support
